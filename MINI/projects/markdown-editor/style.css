@@ -1,0 +1,103 @@
+:root {
+    --bg: #f8fafc;
+    --primary: #6366f1;
+    --panel-bg: #ffffff;
+    --text: #1e293b;
+    --border: #e2e8f0;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    height: 100vh;
+}
+
+.app-container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.back-link {
+    text-decoration: none;
+    color: var(--primary);
+    font-weight: 600;
+}
+
+h1 { font-size: 1.5rem; margin-top: 5px; }
+
+.btn-secondary {
+    background: #ef4444;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.editor-container {
+    display: flex;
+    gap: 20px;
+    flex: 1;
+    min-height: 0; /* Important for flex child to scroll */
+}
+
+.panel {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background: var(--panel-bg);
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+}
+
+.panel-header {
+    background: #f1f5f9;
+    padding: 10px 20px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    border-bottom: 1px solid var(--border);
+    color: #64748b;
+}
+
+textarea {
+    flex: 1;
+    border: none;
+    padding: 20px;
+    font-family: 'Fira Code', monospace;
+    font-size: 1rem;
+    resize: none;
+    outline: none;
+    background: transparent;
+}
+
+.preview {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+    line-height: 1.7;
+}
+
+/* Markdown Styling */
+.preview h1 { margin-bottom: 1rem; border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; }
+.preview h2 { margin: 1.5rem 0 0.5rem; }
+.preview p { margin-bottom: 1rem; }
+.preview code { background: #f1f5f9; padding: 2px 5px; border-radius: 4px; font-family: monospace; }
+.preview ul, .preview ol { margin-left: 1.5rem; margin-bottom: 1rem; }
+
+@media (max-width: 768px) {
+    .editor-container { flex-direction: column; }
+}

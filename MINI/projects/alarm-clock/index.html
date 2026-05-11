@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi Alarm Clock | Mini Projects</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <a href="../../index.html" class="back-link">← Home</a>
+            <h1>Alarm Clock</h1>
+        </header>
+
+        <div class="clock-display">
+            <h2 id="currentTime">00:00:00</h2>
+            <p id="currentDate">Monday, Jan 01</p>
+        </div>
+
+        <div class="alarm-input">
+            <input type="time" id="alarmTime">
+            <button id="setAlarmBtn" class="btn-primary">Set Alarm</button>
+        </div>
+
+        <div class="alarms-list" id="alarmsList">
+            <!-- Alarms will appear here -->
+        </div>
+    </div>
+
+    <!-- Alarm Ringing Overlay -->
+    <div id="alarmOverlay" class="overlay">
+        <div class="overlay-content">
+            <h2>⏰ Alarm Ringing!</h2>
+            <p id="alarmMsg">Time's up!</p>
+            <button id="stopAlarmBtn" class="btn-primary">Stop Alarm</button>
+        </div>
+    </div>
+
+    <!-- Hidden audio for alarm -->
+    <audio id="alarmSound" src="https://assets.mixkit.co/active_storage/sfx/2869/2869-preview.mp3" loop></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>

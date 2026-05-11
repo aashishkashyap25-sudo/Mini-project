@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sidebar Navigation | Mini Projects</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <div class="logo-box">A</div>
+                    <span>Antigravity</span>
+                </div>
+                <button id="toggleSidebar" class="toggle-btn">☰</button>
+            </div>
+
+            <ul class="nav-links">
+                <li class="active"><a href="#"><span class="icon">🏠</span> <span class="text">Dashboard</span></a></li>
+                <li><a href="#"><span class="icon">📊</span> <span class="text">Analytics</span></a></li>
+                <li><a href="#"><span class="icon">👤</span> <span class="text">Profile</span></a></li>
+                <li><a href="#"><span class="icon">⚙️</span> <span class="text">Settings</span></a></li>
+                <li><a href="#"><span class="icon">🔔</span> <span class="text">Notifications</span></a></li>
+            </ul>
+
+            <div class="sidebar-footer">
+                <div class="user-info">
+                    <div class="avatar"></div>
+                    <div class="user-details">
+                        <p class="name">John Doe</p>
+                        <p class="role">Admin</p>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header>
+                <a href="../../index.html" class="back-link">← Home</a>
+                <h1>Responsive Sidebar</h1>
+            </header>
+            
+            <div class="content-body">
+                <div class="card">
+                    <h2>Welcome Back!</h2>
+                    <p>This is a modern, responsive sidebar navigation system. It collapses on mobile and has smooth transitions.</p>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>1,284</h3>
+                        <p>Total Views</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>$4,520</h3>
+                        <p>Revenue</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>84%</h3>
+                        <p>Growth</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

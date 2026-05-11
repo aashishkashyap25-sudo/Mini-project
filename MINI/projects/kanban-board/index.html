@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban Board | Mini Projects</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <a href="../../index.html" class="back-link">← Home</a>
+            <h1>Kanban Board</h1>
+            <button id="addTaskBtn" class="btn-primary">+ Add Task</button>
+        </header>
+
+        <div class="board">
+            <div class="column" id="todo" ondrop="drop(event)" ondragover="allowDrop(event)">
+                <div class="column-header">
+                    <h2>To Do</h2>
+                    <span class="count">0</span>
+                </div>
+                <div class="task-list" id="todo-tasks"></div>
+            </div>
+
+            <div class="column" id="doing" ondrop="drop(event)" ondragover="allowDrop(event)">
+                <div class="column-header">
+                    <h2>Doing</h2>
+                    <span class="count">0</span>
+                </div>
+                <div class="task-list" id="doing-tasks"></div>
+            </div>
+
+            <div class="column" id="done" ondrop="drop(event)" ondragover="allowDrop(event)">
+                <div class="column-header">
+                    <h2>Done</h2>
+                    <span class="count">0</span>
+                </div>
+                <div class="task-list" id="done-tasks"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal for adding/editing tasks -->
+    <div id="taskModal" class="modal">
+        <div class="modal-content">
+            <h2 id="modalTitle">Add Task</h2>
+            <input type="text" id="taskInput" placeholder="Enter task title...">
+            <div class="modal-actions">
+                <button id="cancelBtn" class="btn-secondary">Cancel</button>
+                <button id="saveTaskBtn" class="btn-primary">Save Task</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

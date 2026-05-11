@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendar App | Mini Projects</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <a href="../../index.html" class="back-link">← Home</a>
+            <div class="calendar-header">
+                <button id="prevMonth" class="nav-btn">&lt;</button>
+                <h2 id="monthDisplay">Month Year</h2>
+                <button id="nextMonth" class="nav-btn">&gt;</button>
+            </div>
+        </header>
+
+        <div class="calendar-grid">
+            <div class="weekday">Sun</div>
+            <div class="weekday">Mon</div>
+            <div class="weekday">Tue</div>
+            <div class="weekday">Wed</div>
+            <div class="weekday">Thu</div>
+            <div class="weekday">Fri</div>
+            <div class="weekday">Sat</div>
+            <!-- Days will be injected here -->
+            <div id="daysContainer" class="days-container"></div>
+        </div>
+
+        <div id="noteModal" class="modal">
+            <div class="modal-content">
+                <h3 id="selectedDateText">Date</h3>
+                <textarea id="noteInput" placeholder="Add a note..."></textarea>
+                <div class="modal-actions">
+                    <button id="closeModal" class="btn-secondary">Close</button>
+                    <button id="saveNote" class="btn-primary">Save Note</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

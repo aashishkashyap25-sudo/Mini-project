@@ -1,0 +1,118 @@
+:root {
+    --bg: #f8fafc;
+    --primary: #6366f1;
+    --income: #22c55e;
+    --expense: #ef4444;
+    --card-bg: #ffffff;
+    --text: #1e293b;
+    --radius: 12px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.app-container {
+    max-width: 400px;
+    width: 100%;
+}
+
+header { text-align: center; margin-bottom: 30px; }
+
+.back-link {
+    text-decoration: none;
+    color: var(--primary);
+    display: block;
+    margin-bottom: 10px;
+}
+
+.balance-card {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    color: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+.balance-card p { opacity: 0.8; font-size: 0.9rem; }
+.balance-card h2 { font-size: 2.5rem; margin: 10px 0; }
+
+.stats-row {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.stat-item h3 { font-size: 1.1rem; }
+.stat-item.income h3 { color: var(--income); }
+.stat-item.expense h3 { color: var(--expense); }
+
+h3 { margin: 20px 0 10px; border-bottom: 1px solid #e2e8f0; padding-bottom: 10px; font-size: 1.1rem; }
+
+.list { list-style: none; margin-bottom: 30px; }
+
+.list li {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    position: relative;
+}
+
+.list li.plus { border-right: 5px solid var(--income); }
+.list li.minus { border-right: 5px solid var(--expense); }
+
+.delete-btn {
+    position: absolute;
+    left: -35px;
+    background: #ef4444;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 4px;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+.list li:hover .delete-btn { opacity: 1; }
+
+form .form-group { margin-bottom: 15px; }
+
+label { display: block; margin-bottom: 5px; font-size: 0.9rem; font-weight: 600; }
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-family: inherit;
+    outline: none;
+}
+
+.btn-primary {
+    width: 100%;
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Counter | Mini Projects</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <a href="../../index.html" class="back-link">← Home</a>
+            <h1>Age Counter 🎂</h1>
+            <p>Calculate exactly how old you are!</p>
+        </header>
+
+        <div class="input-card">
+            <label>Enter your Birth Date</label>
+            <input type="date" id="dob">
+            <button id="calculateBtn" class="btn-primary">Calculate Age</button>
+        </div>
+
+        <div id="result" class="result-section">
+            <div class="age-grid">
+                <div class="age-item">
+                    <h2 id="years">0</h2>
+                    <p>Years</p>
+                </div>
+                <div class="age-item">
+                    <h2 id="months">0</h2>
+                    <p>Months</p>
+                </div>
+                <div class="age-item">
+                    <h2 id="days">0</h2>
+                    <p>Days</p>
+                </div>
+            </div>
+
+            <div id="nextBirthday" class="next-birthday">
+                <p>Next birthday in <span id="daysLeft">0</span> days! 🎉</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

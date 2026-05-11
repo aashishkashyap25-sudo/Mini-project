@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Theme Customizer | Mini Projects</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body class="light-mode">
+    <div class="app-container">
+        <header>
+            <a href="../../index.html" class="back-link">← Home</a>
+            <h1>Theme Customizer 🎨</h1>
+        </header>
+
+        <main>
+            <div class="preview-section">
+                <div class="demo-card">
+                    <h2>Live Preview</h2>
+                    <p>Change the settings below to see the magic happen instantly. Your preferences will be saved!</p>
+                    <button class="demo-btn">Primary Action</button>
+                </div>
+            </div>
+
+            <div class="controls-section">
+                <div class="control-group">
+                    <h3>Appearance</h3>
+                    <div class="mode-switch">
+                        <button id="lightBtn" class="mode-btn active">Light</button>
+                        <button id="darkBtn" class="mode-btn">Dark</button>
+                    </div>
+                </div>
+
+                <div class="control-group">
+                    <h3>Primary Color</h3>
+                    <div class="color-grid">
+                        <div class="color-option" style="background: #6366f1;" data-color="#6366f1"></div>
+                        <div class="color-option" style="background: #ec4899;" data-color="#ec4899"></div>
+                        <div class="color-option" style="background: #22c55e;" data-color="#22c55e"></div>
+                        <div class="color-option" style="background: #f59e0b;" data-color="#f59e0b"></div>
+                        <div class="color-option" style="background: #ef4444;" data-color="#ef4444"></div>
+                        <div class="color-option" style="background: #06b6d4;" data-color="#06b6d4"></div>
+                    </div>
+                </div>
+
+                <div class="control-group">
+                    <h3>Border Radius</h3>
+                    <input type="range" id="radiusRange" min="0" max="30" value="12">
+                </div>
+
+                <button id="resetTheme" class="reset-btn">Reset to Default</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

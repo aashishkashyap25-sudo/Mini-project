@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Markdown Editor | Mini Projects</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Fira+Code:wght@400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <div class="header-left">
+                <a href="../../index.html" class="back-link">← Home</a>
+                <h1>Markdown Editor</h1>
+            </div>
+            <button id="clearBtn" class="btn-secondary">Clear</button>
+        </header>
+
+        <div class="editor-container">
+            <div class="panel">
+                <div class="panel-header">Markdown</div>
+                <textarea id="markdownInput" placeholder="Type markdown here..."></textarea>
+            </div>
+            <div class="panel">
+                <div class="panel-header">Preview</div>
+                <div id="previewOutput" class="preview"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

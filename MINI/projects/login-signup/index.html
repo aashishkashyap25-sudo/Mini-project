@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login & Signup | Mini Projects</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <a href="../../index.html" class="back-link">← Home</a>
+        </header>
+
+        <!-- Auth Forms -->
+        <div class="auth-box" id="authBox">
+            <!-- Login Form -->
+            <div class="form-container active" id="loginForm">
+                <h2>Welcome Back</h2>
+                <p>Enter your details to access your account.</p>
+                <form id="login">
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" id="loginEmail" required placeholder="name@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label>Password</label>
+                        <div class="pass-group">
+                            <input type="password" id="loginPass" required placeholder="••••••••">
+                            <button type="button" class="toggle-pass">👁️</button>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-primary">Login</button>
+                </form>
+                <p class="switch-text">Don't have an account? <a href="#" onclick="toggleAuth()">Sign up</a></p>
+            </div>
+
+            <!-- Signup Form -->
+            <div class="form-container" id="signupForm">
+                <h2>Create Account</h2>
+                <p>Join us today! It only takes a minute.</p>
+                <form id="signup">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" id="signupName" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" id="signupEmail" required placeholder="name@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label>Password</label>
+                        <div class="pass-group">
+                            <input type="password" id="signupPass" required placeholder="••••••••">
+                            <button type="button" class="toggle-pass">👁️</button>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-primary">Sign Up</button>
+                </form>
+                <p class="switch-text">Already have an account? <a href="#" onclick="toggleAuth()">Login</a></p>
+            </div>
+        </div>
+
+        <!-- Dashboard (Hidden by default) -->
+        <div class="dashboard" id="dashboard">
+            <div class="dash-card">
+                <h2>Hello, <span id="userName">User</span>!</h2>
+                <p>You have successfully logged in. This is your simple dashboard.</p>
+                <div class="user-stats">
+                    <div class="stat"><span>Email:</span> <span id="userEmailDisplay"></span></div>
+                    <div class="stat"><span>Joined:</span> <span id="joinDate">Today</span></div>
+                </div>
+                <button id="logoutBtn" class="btn-secondary">Logout</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

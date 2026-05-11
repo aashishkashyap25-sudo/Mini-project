@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Popup System | Mini Projects</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <a href="../../index.html" class="back-link">← Home</a>
+            <h1>Draggable Popups</h1>
+        </header>
+
+        <div class="controls">
+            <button class="btn-primary" onclick="openPopup('popup1')">Open Popup 1</button>
+            <button class="btn-primary" onclick="openPopup('popup2')">Open Popup 2</button>
+            <button class="btn-primary" onclick="openPopup('popup3')">Open Popup 3</button>
+        </div>
+
+        <!-- Popup 1 -->
+        <div id="popup1" class="popup">
+            <div class="popup-header">
+                <span>Popup One</span>
+                <button class="close-btn" onclick="closePopup('popup1')">&times;</button>
+            </div>
+            <div class="popup-body">
+                <h3>Hello World!</h3>
+                <p>This is a draggable popup. You can grab the header and move it around.</p>
+            </div>
+        </div>
+
+        <!-- Popup 2 -->
+        <div id="popup2" class="popup">
+            <div class="popup-header">
+                <span>Popup Two</span>
+                <button class="close-btn" onclick="closePopup('popup2')">&times;</button>
+            </div>
+            <div class="popup-body">
+                <h3>Settings</h3>
+                <label><input type="checkbox"> Enable notifications</label>
+                <label><input type="checkbox"> Dark mode</label>
+            </div>
+        </div>
+
+        <!-- Popup 3 -->
+        <div id="popup3" class="popup">
+            <div class="popup-header">
+                <span>Popup Three</span>
+                <button class="close-btn" onclick="closePopup('popup3')">&times;</button>
+            </div>
+            <div class="popup-body">
+                <h3>Images</h3>
+                <div class="img-placeholder"></div>
+                <p>Popups can contain anything!</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

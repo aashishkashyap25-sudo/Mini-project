@@ -1,0 +1,98 @@
+:root {
+    --bg: #f8fafc;
+    --primary: #6366f1;
+    --text: #1e293b;
+    --border: #e2e8f0;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+.app-container { max-width: 450px; width: 100%; }
+
+.back-link { text-decoration: none; color: var(--primary); font-weight: 600; display: block; margin-bottom: 30px; }
+
+.auth-box {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.form-container { display: none; }
+.form-container.active { display: block; animation: fadeIn 0.3s ease; }
+
+h2 { font-size: 1.8rem; margin-bottom: 10px; }
+p { color: #64748b; font-size: 0.95rem; margin-bottom: 25px; }
+
+.form-group { margin-bottom: 20px; }
+label { display: block; margin-bottom: 8px; font-weight: 600; font-size: 0.9rem; }
+
+input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-family: inherit;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+input:focus { border-color: var(--primary); }
+
+.pass-group { position: relative; }
+.toggle-pass {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.1rem;
+}
+
+.btn-primary {
+    width: 100%;
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-top: 10px;
+}
+
+.switch-text { text-align: center; margin-top: 25px; margin-bottom: 0; }
+.switch-text a { color: var(--primary); text-decoration: none; font-weight: 600; }
+
+.dashboard { display: none; }
+.dash-card { background: white; padding: 40px; border-radius: 20px; text-align: center; }
+.user-stats { margin: 30px 0; text-align: left; background: #f8fafc; padding: 20px; border-radius: 12px; }
+.stat { margin-bottom: 10px; display: flex; justify-content: space-between; }
+.stat span:first-child { font-weight: 600; color: #64748b; }
+
+.btn-secondary {
+    background: #f1f5f9;
+    color: #1e293b;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
